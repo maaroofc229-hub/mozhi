@@ -1,0 +1,14 @@
+program odikk
+
+# Arguments are a list, so nothing is ever split on a space.
+# Full path, so a reader sees exactly which program runs.
+
+function main():
+    ["/usr/bin/seq", "1", "5"] odikk
+    lines
+    enn
+    kaanikk
+
+    ["/usr/bin/seq", "5", "1"] odikk
+    kaanikk
+theeru

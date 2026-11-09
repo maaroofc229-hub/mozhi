@@ -1,0 +1,14 @@
+program soochi
+
+# Command-nte output: lines aayi, pinne akkam aayi.
+# (The command's output, into lines, then into numbers.)
+
+function main():
+    ["/usr/bin/seq", "1", "100"] odikk
+    lines aayi varikal
+    0 aayi sum
+    oro line in varikal:
+        sum maatt sum + line akkam
+    theeru
+    ["1 muthal 100 vare koottiyal: ", sum] cherkk kaanikk
+theeru

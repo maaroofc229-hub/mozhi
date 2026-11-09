@@ -1,0 +1,9 @@
+program ezhuthu
+
+# Ezhuthuka, pinne vaayikkuka.  (Write it, then read it back.)
+
+function main():
+    "/tmp/mozhi-ezhuthu.txt" aayi path
+    ezhuth(path, "mozhi ezhuthi\n")
+    path vaayikk kaanikk
+theeru

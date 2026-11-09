@@ -1,0 +1,11 @@
+program gunanam
+
+# Oru loop-nte ullil oru loop.  (A loop inside a loop.)
+
+function main():
+    oro i in [1, 2, 3, 4, 5]:
+        oro j in [1, 2, 3, 4, 5]:
+            [i, " x ", j, " = ", i * j] cherkk kaanikk
+        theeru
+    theeru
+theeru

@@ -1,0 +1,18 @@
+program koottal
+
+# `aayi` brings a name into being.  `maatt` changes one that exists.
+# Those are the only two ways anything moves.
+
+function total(numbers):
+    0 aayi sum
+    oro n in numbers:
+        sum maatt sum + n
+    theeru
+    sum tharu
+theeru
+
+function main():
+    [88, 92, 79, 95] aayi marks
+    total(marks) kaanikk
+    ["madhyam: ", total(marks) / (marks enn)] cherkk kaanikk
+theeru

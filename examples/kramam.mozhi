@@ -1,0 +1,29 @@
+program kramam
+
+# Recurse cheyyunnu.  (Recursion, since there is no while.)
+
+function fact(n):
+    n 2 kurav aa engil:
+        1 tharu
+    theeru
+    n * fact(n - 1) tharu
+theeru
+
+function fib(n):
+    n 2 kurav aa engil:
+        n tharu
+    theeru
+    fib(n - 1) + fib(n - 2) tharu
+theeru
+
+function main():
+    "factorial" kaanikk
+    oro n in [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]:
+        [n, "! = ", fact(n)] cherkk kaanikk
+    theeru
+
+    "fibonacci" kaanikk
+    oro n in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]:
+        fib(n) kaanikk
+    theeru
+theeru

@@ -1,0 +1,11 @@
+program vakku
+
+# Naalu vakhyam.  (Four sentences.)  No pipe operator anywhere --
+# each line's result flows on as `athu`, "it".
+
+function main():
+    "/etc/hosts" vaayikk
+    lines
+    enn
+    kaanikk
+theeru

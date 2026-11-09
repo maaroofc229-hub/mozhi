@@ -1,0 +1,19 @@
+program valiya
+
+# `n best kooduthal aa` is "n is more than best" -- the copula `aa`
+# closes the sentence, the way it does in speech.
+
+function biggest(numbers):
+    numbers first aayi best
+    oro n in numbers:
+        n best kooduthal aa engil:
+            best maatt n
+        theeru
+    theeru
+    best tharu
+theeru
+
+function main():
+    [3, 41, 17, 92, 8] aayi nums
+    biggest(nums) kaanikk
+theeru

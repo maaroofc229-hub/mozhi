@@ -1,0 +1,26 @@
+program pattika
+
+# `aa` is the Malabari copula, and it closes the sentence:
+#     baaki(n, 15) 0 aa     ->  n % 15 is 0
+
+function vakk(n):
+    baaki(n, 15) 0 aa engil:
+        "FizzBuzz" tharu
+    ilyengil:
+        baaki(n, 3) 0 aa engil:
+            "Fizz" tharu
+        ilyengil:
+            baaki(n, 5) 0 aa engil:
+                "Buzz" tharu
+            ilyengil:
+                n tharu
+            theeru
+        theeru
+    theeru
+theeru
+
+function main():
+    oro n in [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]:
+        vakk(n) kaanikk
+    theeru
+theeru
